@@ -1,3 +1,5 @@
-### Hi, I'm Eric 👋
+# Eric S. Landry
 
-To talk business, head to my [LinkedIn Profile](https://www.linkedin.com/in/ericslandry/)
+Software architect exploring AI, agentic systems and human–AI collaboration.
+
+[LinkedIn](https://www.linkedin.com/in/ericslandry/)
