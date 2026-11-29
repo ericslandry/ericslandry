@@ -1,5 +1,7 @@
 # Eric S. Landry
 
-Software architect exploring AI, agentic systems and human–AI collaboration.
+Exploring how AI changes the way we think, build and collaborate.
 
-[LinkedIn](https://www.linkedin.com/in/ericslandry/)
+Interested in agentic systems, AI-native engineering, knowledge representation and human–AI interaction.
+
+Always curious. Always learning.
